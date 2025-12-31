@@ -1,0 +1,27 @@
+backend:
+  name: git-gateway
+  branch: main
+
+media_folder: "assets/uploads"
+public_folder: "/assets/uploads"
+
+collections:
+  - name: "notes"
+    label: "Notes"
+    folder: "content/notes"
+    create: true
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Subject", name: "subject", widget: "select", options: ["English","Physics","Chemistry","Biology","Geography"] }
+      - { label: "PDF", name: "file", widget: "file" }
+      - { label: "Description", name: "description", widget: "text" }
+
+  - name: "ncert"
+    label: "NCERT Q&A"
+    folder: "content/ncert"
+    create: true
+    fields:
+      - { label: "Title", name: "title", widget: "string" }
+      - { label: "Subject", name: "subject", widget: "select", options: ["English","Physics","Chemistry","Biology","Geography"] }
+      - { label: "PDF", name: "file", widget: "file" }
+      - { label: "Description", name: "description", widget: "text" }
